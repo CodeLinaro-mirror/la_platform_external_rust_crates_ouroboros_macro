@@ -1,0 +1,4 @@
+# This project has been removed. Please contact android-rust-dev@ before
+# attempting to sync/add this project again.
+
+include platform/prebuilts/rust:master:/OWNERS
